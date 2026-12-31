@@ -1,4 +1,4 @@
-# Online Voting System
+# Online Voting System 
 
 A web-based Online Voting System developed using Python Flask and PostgreSQL.
 
